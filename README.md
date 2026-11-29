@@ -17,12 +17,12 @@ Excel-based corporate cafeteria and catering billing system uniting dynamic menu
 ## 📸 System Screenshots
 
 ### Executive Canteen Dashboard
-<img width="1278" height="860" alt="Corporate Catering Dashboard" src="./screenshots/Fig1_Corporate_food_supporting_dashboard_inter.png" />
+<img width="1278" height="860" alt="Corporate Catering Dashboard" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE6Fown6_IBnFvcJZh3SXJJoKbQGuLX6dc6PVuvXWXHQi2FDtkhkk3nDvojXY8NZW3SKaKbKhXRy5bgEXSboWrJGvIFBsKGPDkVYgndO09g7Dqo5DTGNMLdYRiJM9pgO_h-wQEfWoDeVJEsGIQIRF8UTH0paboamkHigu9yVPUBF4u762p7bAK9CvENmo/s1600/Fig1_Corporate_food_supporting_dashboard_inter.png" />
 
 *Interactive Dashboard showing `FinEdge Advisory LLP`, `RoyalPlatter Hospitality LLP`, `By System Order` pricing, daily meal counts, employee headcounts, `Per Emp Cost`, GST monthly summary, and Day Wise Consumption chart.*
 
 ### Vendor Remarks & SLA Audit Log
-<img width="1270" height="835" alt="Vendor Remarks Audit Log" src="./screenshots/Fig2_Vendor_remarks_log_tracking_delivery.png" />
+<img width="1270" height="835" alt="Vendor Remarks Audit Log" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3HQDQzwBNAqiZuqkXDK4wUiKJBCQ9Aqfo3mnvFealDzOtvgsS6nLgHegaiJUzDTx5bgMNVkp9iQWBk6bK5PIvoeT5F7DXIZ-KBXrwH47s3q9WKLjPCuYactZnDgYRWT5FAgeZhPm7RXk3YjzuO-vYkomEndDzyYjHJtmV3Fyw12CtyJq19OYlfd0tVLI/s1600/Fig2_Vendor_remarks_log_tracking_delivery.png" />
 
 *Vendor audit log capturing delivery timings, staffing volume changes, service notes, and unique month+vendor lookup keys.*
 
